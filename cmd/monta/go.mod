@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/adrg/xdg v0.5.3
 	github.com/spf13/cobra v1.10.2
-	github.com/spf13/pflag v1.0.10
+	github.com/spf13/pflag v1.1.0
 	go.einride.tech/monta v0.0.0-00010101000000-000000000000
 )
 
