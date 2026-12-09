@@ -1,6 +1,6 @@
 module go.einride.tech/monta
 
-go 1.27.4
+go 1.27.5
 
 require gotest.tools/v3 v3.5.2
 
